@@ -1,3 +1,5 @@
+
+
 # About
 
 This is a small library for doing graphics on <canvas> elements. It's like
@@ -66,7 +68,7 @@ first two points specify the start point. After that, sets of four
 arguments are given: the first two specify the control point and the last
 specifies the end point for that part of the curve. For example:
 
-    quadratic(0, 0, 30, 20, 100, 100, 80, 60, 200, 200)
+    c.quadratic(0, 0, 30, 20, 100, 100, 80, 60, 200, 200)
 
 Would draw two quadratic curves. The first would start at (0, 0) and end at
 (100, 100), with a control point at (30, 20). The second would start at
